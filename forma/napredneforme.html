@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="bs">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h2>Registracijska forma</h2>
+
+        <form>
+            <fieldset>
+                <legend><h3>Lični podaci</h3></legend>
+
+                <label for="ime">Ime i prezime</label><br>
+                <input type="text" id="ime" name="ime" placeholder="Unesite ime i prezime" required><br><br>
+
+                <label for="email">Email</label><br>
+                <input type="email" id="email" name="email" placeholder="Unesite svoj email" required><br><br>
+
+                <label for="password">Password</label><br>
+                <input type="password" id="password"  name="password" placeholder="Unesite svoj password"><br><br>
+
+                <label for="number">Godine</label>
+                <input type="number" id="number" name="number" min="18" max="100"><br><br>
+
+                <label for="pol">Pol</label><br>
+                <input type="radio" id="musko" name="pol" checked> Musko
+                <input type="radio" id="zensko" name="pol" >Zensko <br><br>
+
+                <label for="checkbox">Hobi </label><br>
+                <input type="checkbox" name="checkbox" id="Citanje" >Citanje<br>
+                <input type="checkbox" name="checkbox" id="Sport"> Sport<br>
+                <input type="checkbox" name="checkbox" id="Muzika"> Muzika<br><br>
+
+                <label for="ime">Grad</label><br>
+                <select id="ime" name="ime"><br>
+                    <optgroup label="BiH">
+                        <option>Sarajevo</option>
+                        <option>Zenica</option>
+                        <option>Mostar</option>
+                    </optgroup>
+                    <optgroup label="Hrvatska">
+                        <option>Pula</option>
+                        <option>Zagreb</option>
+                        <option>Dalmacija</option>
+                    </optgroup>
+                </select><br><br>
+                <label for="color">Omiljena boja</label><br>
+                <input type="color" id="color" name="color" value="#FFFFFF"><br><br>
+
+                <label for="date">Datum rođenja</label><br>
+                <input type="date" name="date" id="date"><br><br>
+
+                <label for="file">Slika profila</label><br>
+                <input type="file" id="file" name="file" accept="image/"><br><br>
+
+                
+                <label for="poruka">Opisite se</label> <br>
+                <textarea id="poruka" name="poruka" rows="4" cols="30" placeholder="Opis"></textarea><br><br>
+
+
+
+
+
+
+            </fieldset>
+
+
+
+
+
+
+
+
+
+        </form>
+    </body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>
